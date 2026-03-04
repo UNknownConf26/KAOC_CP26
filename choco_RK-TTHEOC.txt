@@ -1,0 +1,3 @@
+The code used to run the RK-TTHEOC experiments is not included in this repository. Contact the corresponding author of the original article on the TTHEOC rule [1] for that source code.
+
+[1] Roger Kameugne, Sévérine Fetgo Betmbe, Thierry Noulamo, and Clémentin Tayou Djamegni. Improved timetable edge finder rule for cumulative constraint with profile. Computers & Operations Research, 172:106795, 2024.
