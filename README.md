@@ -1,4 +1,4 @@
-Code, instnaces, models, and results for CP26 reviews.
+Code, instances, models, and results for CP26 reviews.
 
 Added files to the Chuffed solver are:
 
